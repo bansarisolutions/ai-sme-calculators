@@ -1,0 +1,60 @@
+{
+  "version": "1.0.0",
+  "id": "earnedValue",
+  "title": "Earned Value (EVM) Snapshot",
+  "currency": "USD",
+  "description": "Calculate CPI, SPI, and variances.",
+  "ui": {
+    "resultCards": [
+      "cpi",
+      "spi",
+      "varianceCost",
+      "varianceSchedule"
+    ],
+    "chart": {
+      "type": "line",
+      "series": [
+        "pv",
+        "ev",
+        "ac"
+      ],
+      "title": "PV vs EV vs AC"
+    },
+    "showAssumptions": false
+  },
+  "inputs": [
+    {
+      "key": "pv",
+      "label": "Planned Value (PV)",
+      "type": "number",
+      "min": 0,
+      "max": 1000000,
+      "step": 1000,
+      "default": 50000
+    },
+    {
+      "key": "ev",
+      "label": "Earned Value (EV)",
+      "type": "number",
+      "min": 0,
+      "max": 1000000,
+      "step": 1000,
+      "default": 45000
+    },
+    {
+      "key": "ac",
+      "label": "Actual Cost (AC)",
+      "type": "number",
+      "min": 0,
+      "max": 1000000,
+      "step": 1000,
+      "default": 48000
+    }
+  ],
+  "labels": {
+    "cpi": "CPI",
+    "spi": "SPI",
+    "varianceCost": "Cost Variance (CV)",
+    "varianceSchedule": "Schedule Variance (SV)"
+  }
+}

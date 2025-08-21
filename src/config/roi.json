@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "id": "roi",
+  "title": "AI/SME ROI Calculator",
+  "currency": "USD",
+  "description": "Estimate savings and payback from AI-enhanced project controls.",
+  "ui": {
+    "resultCards": [
+      "roiPercent",
+      "annualNetBenefit",
+      "paybackMonths"
+    ],
+    "chart": {
+      "type": "line",
+      "series": [
+        "monthlySavings",
+        "monthlyCost"
+      ],
+      "xAxis": "month",
+      "months": 12,
+      "title": "Monthly Savings vs. Costs (12 months)"
+    },
+    "showAssumptions": true
+  },
+  "assumptions": [
+    "Labor savings assume repetitive tasks automated by AI/SME workflows.",
+    "Error reduction reflects fewer rework incidents and cleaner submissions.",
+    "Illustrative estimate, not a guarantee."
+  ],
+  "inputs": [
+    {
+      "key": "laborRate",
+      "label": "Avg Fully Loaded Labor Rate ($/hr)",
+      "type": "number",
+      "min": 25,
+      "max": 300,
+      "step": 5,
+      "default": 115
+    },
+    {
+      "key": "hoursSavedPerMonth",
+      "label": "Hours Saved per Month",
+      "type": "number",
+      "min": 0,
+      "max": 2000,
+      "step": 10,
+      "default": 240
+    },
+    {
+      "key": "licenseCostPerMonth",
+      "label": "Platform/License Cost per Month",
+      "type": "number",
+      "min": 0,
+      "max": 20000,
+      "step": 50,
+      "default": 1500
+    },
+    {
+      "key": "baselineErrorRatePct",
+      "label": "Baseline Error/Rework Rate (%)",
+      "type": "number",
+      "min": 0,
+      "max": 50,
+      "step": 0.5,
+      "default": 7.5
+    },
+    {
+      "key": "errorCostPerIncident",
+      "label": "Avg Cost per Error/Incident ($)",
+      "type": "number",
+      "min": 0,
+      "max": 50000,
+      "step": 100,
+      "default": 2500
+    },
+    {
+      "key": "incidentsPerMonth",
+      "label": "Incidents per Month",
+      "type": "number",
+      "min": 0,
+      "max": 1000,
+      "step": 1,
+      "default": 20
+    },
+    {
+      "key": "errorReductionPct",
+      "label": "Projected Error Reduction (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 40
+    },
+    {
+      "key": "pilotMonths",
+      "label": "Pilot Duration (months)",
+      "type": "number",
+      "min": 1,
+      "max": 24,
+      "step": 1,
+      "default": 12
+    }
+  ]
+}

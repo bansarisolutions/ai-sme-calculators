@@ -1,0 +1,61 @@
+{
+  "version": "1.0.0",
+  "id": "compliance",
+  "title": "Compliance Calculator",
+  "currency": "USD",
+  "description": "Estimate avoided penalties and compliance savings.",
+  "ui": {
+    "resultCards": [
+      "avoidedCosts",
+      "hoursSaved",
+      "riskReduction"
+    ],
+    "chart": {
+      "type": "bar",
+      "series": [
+        "avoidedCosts",
+        "hoursSaved"
+      ],
+      "title": "Compliance Impact"
+    },
+    "showAssumptions": true
+  },
+  "assumptions": [
+    "Finding cost includes remediation, staff time, and potential penalties.",
+    "Error reduction driven by standardized checklists and AI QA."
+  ],
+  "inputs": [
+    {
+      "key": "penaltyRate",
+      "label": "Avg Penalty per Violation ($)",
+      "type": "number",
+      "min": 0,
+      "max": 50000,
+      "step": 100,
+      "default": 5000
+    },
+    {
+      "key": "violationsPerYear",
+      "label": "Expected Violations per Year",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "key": "reductionPct",
+      "label": "Projected Reduction (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 30
+    }
+  ],
+  "labels": {
+    "avoidedCosts": "Avoided Costs",
+    "hoursSaved": "Hours Saved",
+    "riskReduction": "Risk Reduction (%)"
+  }
+}

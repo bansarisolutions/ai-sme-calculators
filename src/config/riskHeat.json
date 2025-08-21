@@ -1,0 +1,51 @@
+{
+  "version": "1.0.0",
+  "id": "riskHeat",
+  "title": "Risk & Change Order Heat Map",
+  "description": "Visualize risks by likelihood and impact.",
+  "ui": {
+    "resultCards": [
+      "highRiskCount",
+      "changeOrderImpact"
+    ],
+    "chart": {
+      "type": "matrix",
+      "series": [],
+      "title": "Risk Heat Map"
+    },
+    "showAssumptions": true
+  },
+  "inputs": [
+    {
+      "key": "risksHigh",
+      "label": "High Risks Identified",
+      "type": "number",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "key": "risksMedium",
+      "label": "Medium Risks Identified",
+      "type": "number",
+      "min": 0,
+      "max": 50,
+      "step": 1,
+      "default": 10
+    },
+    {
+      "key": "changeOrders",
+      "label": "Change Orders (%)",
+      "type": "number",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "default": 15
+    }
+  ],
+  "labels": {
+    "highRiskCount": "High-Risk Items",
+    "changeOrderImpact": "CO Impact (% of contract)"
+  }
+}

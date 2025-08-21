@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "id": "readiness",
+  "title": "Readiness Scorecard",
+  "description": "Assess organizational readiness on a 0\u2013100 scale.",
+  "ui": {
+    "resultCards": [
+      "readinessScore"
+    ],
+    "chart": null,
+    "showAssumptions": false
+  },
+  "inputs": [
+    {
+      "key": "dataMaturity",
+      "label": "Data Maturity (0-10)",
+      "type": "number",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "key": "processMaturity",
+      "label": "Process Maturity (0-10)",
+      "type": "number",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 5
+    },
+    {
+      "key": "staffTraining",
+      "label": "Staff Training (0-10)",
+      "type": "number",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "default": 5
+    }
+  ],
+  "weights": {
+    "dataMaturity": 0.4,
+    "processMaturity": 0.3,
+    "staffTraining": 0.3
+  },
+  "labels": {
+    "readinessScore": "Readiness Score"
+  }
+}
